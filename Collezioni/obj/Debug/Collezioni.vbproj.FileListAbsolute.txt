@@ -1,0 +1,13 @@
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Collezioni.vbproj.AssemblyReference.cache
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Collezioni.vbproj.GenerateResource.cache
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Collezioni.vbproj.CoreCompileInputs.cache
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\bin\Debug\Pokemon.exe.config
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\bin\Debug\Pokemon.exe
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\bin\Debug\Pokemon.pdb
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\bin\Debug\Pokemon.xml
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Pokemon.Form1.resources
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Pokemon.Form2.resources
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Pokemon.Resources.resources
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Pokemon.exe
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Pokemon.xml
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Pokemon.pdb
